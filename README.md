@@ -3,6 +3,9 @@
 ## Link
 https://www.loom.com/share/110573d175504385a002bc55ffb96560
 
+## Reflection
+This project says I think in systems, not just features. Rather than stopping at "call an LLM and display the result," I layered in RAG retrieval, prompt caching, structured JSON output, and an observability log, with each decision justified by a concrete trade-off I was willing to own. The testing suite (26 tests, all offline via mocks) shows I treat reliability as a first-class concern, not an afterthought. The ethics section reveals something I value more than most: I am honest about what the system cannot do, including an uncalibrated confidence score, a brittle keyword retriever, and a narrow bug-pattern corpus. The "Collaboration with AI" section is the most self-aware part: I accepted a useful suggestion and pushed back on a flawed one, which means I use AI as a thinking partner rather than an oracle. The lazy-initialization fix for the API client, discovered only when the app crashed without a key, shows I learn from real failure modes rather than hypothetical ones. Taken together, this project reflects an engineer who ships working software, understands its limits, and does not pretend the hard parts do not exist.
+
 ## Original Project
 
 **Module 1 — Game Glitch Investigator**
